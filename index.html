@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plano de 30 dias — Thaís</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=Lora:ital,wght@0,400..600;1,400..600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FAF5EE;
+    --bg-soft: #F2EAD9;
+    --surface: #FFFAF1;
+    --ink: #2A1F1A;
+    --ink-soft: #5C4D44;
+    --ink-muted: #8F7E72;
+    --accent: #B85450;
+    --accent-deep: #7A2E2C;
+    --accent-soft: #E8B5A8;
+    --line: #E5D7C0;
+    --line-strong: #C9B89A;
+    --green: #6B8E4E;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Lora', Georgia, serif;
+    font-size: 17px;
+    line-height: 1.7;
+    font-weight: 400;
+    letter-spacing: -0.005em;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.25;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.16  0 0 0 0 0.12  0 0 0 0 0.10  0 0 0 0.07 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  main {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 26px;
+  }
+
+  /* ===== Hero ===== */
+  .hero {
+    padding: 72px 0 56px;
+  }
+
+  .hero__eyebrow {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 24px;
+  }
+
+  .hero__title {
+    font-family: 'Fraunces', Georgia, serif;
+    font-variation-settings: 'opsz' 144, 'SOFT' 50;
+    font-weight: 350;
+    font-size: clamp(40px, 10vw, 60px);
+    line-height: 1.0;
+    letter-spacing: -0.03em;
+    margin-bottom: 24px;
+    color: var(--ink);
+  }
+
+  .hero__title em {
+    font-style: italic;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    color: var(--accent);
+    font-weight: 350;
+  }
+
+  .hero__intro {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-variation-settings: 'opsz' 48, 'SOFT' 50;
+    font-weight: 380;
+    font-size: clamp(19px, 4.8vw, 22px);
+    line-height: 1.4;
+    color: var(--ink-soft);
+    max-width: 540px;
+  }
+
+  .hero__divider {
+    margin: 40px 0 0;
+    width: 60px;
+    height: 1.5px;
+    background: var(--accent);
+  }
+
+  /* ===== Letter section ===== */
+  .letter {
+    padding: 48px 0 56px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .letter p {
+    margin-bottom: 22px;
+    color: var(--ink-soft);
+    font-size: 16.5px;
+    line-height: 1.65;
+  }
+
+  .letter p strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .letter p:first-of-type::first-letter {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    font-style: italic;
+    font-weight: 350;
+    font-size: 3em;
+    line-height: 0.85;
+    float: left;
+    padding: 4px 10px 0 0;
+    color: var(--accent);
+  }
+
+  /* ===== Section ===== */
+  section {
+    padding: 56px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  section:last-of-type { border-bottom: none; }
+
+  .section-eyebrow {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 96, 'SOFT' 30;
+    font-weight: 380;
+    font-size: clamp(28px, 6.5vw, 38px);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin-bottom: 14px;
+  }
+
+  .section-title em {
+    font-style: italic;
+    color: var(--accent);
+    font-weight: 350;
+  }
+
+  .section-intro {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-variation-settings: 'opsz' 32;
+    color: var(--ink-soft);
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 32px;
+    max-width: 560px;
+  }
+
+  /* ===== The 4 deliverables ===== */
+  .deliverables {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .deliverable {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 26px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .deliverable::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--accent);
+  }
+
+  .deliverable__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 14px;
+  }
+
+  .deliverable__num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    font-weight: 300;
+    font-size: 42px;
+    color: var(--accent-soft);
+    line-height: 0.85;
+    letter-spacing: -0.03em;
+  }
+
+  .deliverable__deadline {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-align: right;
+    line-height: 1.3;
+  }
+
+  .deliverable__deadline strong {
+    display: block;
+    font-style: normal;
+    font-family: 'Lora', serif;
+    color: var(--ink);
+    font-size: 15px;
+    letter-spacing: -0.005em;
+    text-transform: none;
+    margin-top: 2px;
+    font-weight: 600;
+  }
+
+  .deliverable__title {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 48, 'SOFT' 30;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 14px;
+    letter-spacing: -0.015em;
+  }
+
+  .deliverable__title em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .deliverable__body {
+    color: var(--ink-soft);
+    font-size: 15.5px;
+    line-height: 1.6;
+  }
+
+  .deliverable__body p {
+    margin-bottom: 12px;
+  }
+
+  .deliverable__body p:last-child { margin-bottom: 0; }
+
+  .deliverable__body strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .deliverable__list {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+  }
+
+  .deliverable__list li {
+    padding-left: 20px;
+    position: relative;
+    margin-bottom: 8px;
+    line-height: 1.55;
+  }
+
+  .deliverable__list li::before {
+    content: '✶';
+    position: absolute;
+    left: 0;
+    top: 1px;
+    color: var(--accent-soft);
+    font-size: 12px;
+  }
+
+  /* ===== Saturday spotlight ===== */
+  .spotlight {
+    background: linear-gradient(135deg, var(--bg-soft) 0%, var(--surface) 100%);
+    border-radius: 8px;
+    padding: 32px 28px;
+    margin: 32px 0;
+    position: relative;
+    border: 1px solid var(--line);
+  }
+
+  .spotlight__star {
+    position: absolute;
+    top: -12px;
+    left: 28px;
+    background: var(--accent);
+    color: var(--bg);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-family: 'Fraunces', serif;
+  }
+
+  .spotlight__label {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .spotlight__title {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 64, 'SOFT' 30;
+    font-weight: 450;
+    font-size: 24px;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+
+  .spotlight p {
+    color: var(--ink-soft);
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+
+  .spotlight p:last-child { margin-bottom: 0; }
+
+  /* ===== Pricing block ===== */
+  .pricing {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 24px;
+    margin: 24px 0 0;
+  }
+
+  .pricing__label {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  .pricing__row {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+    font-size: 15px;
+  }
+
+  .pricing__row:last-child { border-bottom: none; }
+
+  .pricing__service {
+    color: var(--ink);
+  }
+
+  .pricing__old {
+    font-family: 'Fraunces', serif;
+    color: var(--ink-muted);
+    text-decoration: line-through;
+    font-size: 14px;
+    font-feature-settings: 'tnum' 1;
+  }
+
+  .pricing__new {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 32;
+    color: var(--accent);
+    font-weight: 500;
+    font-feature-settings: 'tnum' 1;
+    font-size: 17px;
+  }
+
+  /* ===== Goal callout ===== */
+  .goal {
+    background: var(--ink);
+    color: var(--bg);
+    border-radius: 8px;
+    padding: 36px 28px;
+    margin: 32px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .goal::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, var(--accent) 0%, transparent 70%);
+    opacity: 0.3;
+    pointer-events: none;
+  }
+
+  .goal__label {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-soft);
+    margin-bottom: 16px;
+    position: relative;
+  }
+
+  .goal__number {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 144, 'SOFT' 70;
+    font-weight: 350;
+    font-size: clamp(64px, 18vw, 96px);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: var(--bg);
+    margin-bottom: 8px;
+    position: relative;
+  }
+
+  .goal__caption {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-variation-settings: 'opsz' 32;
+    font-size: 18px;
+    color: var(--accent-soft);
+    line-height: 1.4;
+    position: relative;
+  }
+
+  /* ===== Daily/weekly rhythm ===== */
+  .rhythm {
+    list-style: none;
+    margin-top: 24px;
+  }
+
+  .rhythm li {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px dotted var(--line);
+    align-items: baseline;
+  }
+
+  .rhythm li:last-child { border-bottom: none; }
+
+  .rhythm__when {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .rhythm__what {
+    color: var(--ink-soft);
+    font-size: 15.5px;
+    line-height: 1.5;
+  }
+
+  .rhythm__what strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* ===== Closing note ===== */
+  .closing {
+    padding: 48px 0 32px;
+    text-align: left;
+  }
+
+  .closing__quote {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-variation-settings: 'opsz' 96, 'SOFT' 70;
+    font-weight: 350;
+    font-size: clamp(22px, 5.2vw, 28px);
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    padding: 24px 0 24px 22px;
+    border-left: 2px solid var(--accent);
+    margin-bottom: 32px;
+  }
+
+  .closing p {
+    color: var(--ink-soft);
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 18px;
+  }
+
+  .closing p strong {
+    color: var(--ink);
+  }
+
+  /* Footer */
+  footer {
+    padding: 48px 0 64px;
+    text-align: center;
+    border-top: 1px solid var(--line);
+  }
+
+  footer .mark {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    font-weight: 350;
+    font-size: 28px;
+    color: var(--accent);
+    margin-bottom: 14px;
+    letter-spacing: -0.02em;
+  }
+
+  footer .by {
+    font-size: 13px;
+    color: var(--ink-muted);
+    line-height: 1.6;
+  }
+
+  footer .by em {
+    font-family: 'Fraunces', serif;
+    color: var(--accent);
+    font-style: italic;
+  }
+
+  /* Reveal animation */
+  .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .reveal.is-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 480px) {
+    main { padding: 0 22px; }
+    .hero { padding: 56px 0 44px; }
+    section { padding: 44px 0; }
+    .deliverable { padding: 22px 20px; }
+    .spotlight { padding: 28px 22px; }
+    .goal { padding: 32px 22px; }
+    .pricing__row { grid-template-columns: 1fr auto; }
+    .pricing__old { display: none; }
+    .rhythm li { grid-template-columns: 70px 1fr; }
+  }
+
+  @media (min-width: 720px) {
+    main { padding: 0 50px; }
+  }
+</style>
+</head>
+<body>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero__eyebrow reveal">Plano de 30 dias · Maio – Junho</div>
+    <h1 class="hero__title reveal">Pra você, <em>Thaís.</em></h1>
+    <p class="hero__intro reveal">Um plano pequeno, com passos que cabem na sua semana. Sem promessas grandes, sem desespero. Só o que precisa ser feito.</p>
+    <div class="hero__divider reveal"></div>
+  </header>
+
+  <!-- ===== Carta de abertura ===== -->
+  <section class="letter">
+    <div class="reveal">
+      <p>Antes de qualquer plano, três coisas que eu quero que você leia com calma.</p>
+
+      <p><strong>A primeira:</strong> você não está começando do zero. Você tem um ano de prática, tem clientes que voltaram, tem uma parceria com uma profissional referência, tem espaço pra atender e tem material pra trabalhar. O que falta não é base. É ritmo.</p>
+
+      <p><strong>A segunda:</strong> o medo que você sente toda vez que vai atender uma cliente é normal. Eu sinto medo a cada projeto novo que fecho. A diferença entre quem cresce e quem para não é deixar de sentir medo — é fazer junto com ele. Você não precisa esperar a coragem chegar pra começar. A coragem aparece depois, quando você já está no meio.</p>
+
+      <p><strong>A terceira:</strong> esse plano foi pensado pra ser pequeno de propósito. Quatro entregas em 30 dias. Nada além disso. Quando a gente faz pouca coisa e termina, isso vira combustível pra próxima rodada. Quando a gente faz muita coisa e não termina, isso vira mais um motivo pra travar. Eu prefiro a primeira.</p>
+    </div>
+  </section>
+
+  <!-- ===== As 4 entregas ===== -->
+  <section>
+    <div class="section-eyebrow reveal">As entregas</div>
+    <h2 class="section-title reveal">Quatro coisas, <em>quatro datas.</em></h2>
+    <p class="section-intro reveal">Tudo que precisa ser feito até o fim de junho. Nada mais.</p>
+
+    <div class="deliverables">
+
+      <!-- Entrega 01 - Sábado -->
+      <div class="deliverable reveal">
+        <div class="deliverable__head">
+          <div class="deliverable__num">01</div>
+          <div class="deliverable__deadline">
+            Esta semana
+            <strong>Sábado, 9 de maio</strong>
+          </div>
+        </div>
+        <h3 class="deliverable__title">Sábado com a sua amiga, <em>com intenção.</em></h3>
+        <div class="deliverable__body">
+          <p>Esse sábado é o dia mais importante do seu mês. Você vai estar do lado de uma profissional com 8 anos de mercado e fila de noivas até 2027. Não é uma assistência qualquer — é uma aula de R$ 0 que outras maquiadoras pagariam caro pra ter.</p>
+          <p><strong>Como aproveitar:</strong></p>
+          <ul class="deliverable__list">
+            <li>Chega 15 minutos antes. Leva caderno.</li>
+            <li>Observa o atendimento inteiro: como ela recebe a noiva, como conversa com a mãe, como organiza o tempo, como cobra, como se despede.</li>
+            <li>Faz pergunta operacional, não só técnica: "como você precifica?", "como você lida com noiva ansiosa?", "como você fecha indicação com cerimonialista?".</li>
+            <li>Antes de ir embora, propõe: <em>"posso vir todo sábado te ajudar pelos próximos dois meses? Eu quero aprender com você."</em></li>
+            <li>Pergunta sobre o curso dela. Mesmo que ainda não seja específico de noiva.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Entrega 02 - Conteúdo -->
+      <div class="deliverable reveal">
+        <div class="deliverable__head">
+          <div class="deliverable__num">02</div>
+          <div class="deliverable__deadline">
+            Próximas 2 semanas
+            <strong>Até 22 de maio</strong>
+          </div>
+        </div>
+        <h3 class="deliverable__title">Conteúdo de São João <em>no Instagram.</em></h3>
+        <div class="deliverable__body">
+          <p>Junho é seu mês. Mas o conteúdo precisa estar rodando antes — quando o pessoal começa a procurar maquiadora, você já tem que estar aparecendo. Conteúdo postado em junho chega tarde demais.</p>
+          <p><strong>Meta de postagem:</strong></p>
+          <ul class="deliverable__list">
+            <li><strong>5 posts no feed</strong> com tema São João: paletas que combinam com a estética junina, antes/depois de produções temáticas, dicas rápidas de make pra arraial.</li>
+            <li><strong>1 reel completo</strong>: produção inteira com a Beatriz como modelo (make + cabelo + roupa temática). Esse é o post-âncora pra impulsionar com tráfego pago.</li>
+            <li><strong>Stories diários</strong>: bastidor, processo, antes/depois rápido. Sem perfeição — só presença.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Entrega 03 - Tabela -->
+      <div class="deliverable reveal">
+        <div class="deliverable__head">
+          <div class="deliverable__num">03</div>
+          <div class="deliverable__deadline">
+            Até fim de maio
+            <strong>Até 31 de maio</strong>
+          </div>
+        </div>
+        <h3 class="deliverable__title">Tabela de preços <em>e combos de junho.</em></h3>
+        <div class="deliverable__body">
+          <p>Hoje você cobra R$ 100 de maquiagem. Tira R$ 30 de material, R$ 30 de comissão, R$ 20 de deslocamento — sobram R$ 20. Isso não é precificação, é trabalho gratuito. Reprecifica antes de junho.</p>
+
+          <div class="pricing">
+            <div class="pricing__label">Sugestão de tabela</div>
+            <div class="pricing__row">
+              <span class="pricing__service">Maquiagem social</span>
+              <span class="pricing__old">R$ 100</span>
+              <span class="pricing__new">R$ 130</span>
+            </div>
+            <div class="pricing__row">
+              <span class="pricing__service">Cílios fio a fio</span>
+              <span class="pricing__old">R$ 90</span>
+              <span class="pricing__new">R$ 120</span>
+            </div>
+            <div class="pricing__row">
+              <span class="pricing__service">Combo São João — Make + Penteado simples</span>
+              <span class="pricing__old"></span>
+              <span class="pricing__new">R$ 180</span>
+            </div>
+            <div class="pricing__row">
+              <span class="pricing__service">Combo São João Premium — Make + Penteado + Cílios</span>
+              <span class="pricing__old"></span>
+              <span class="pricing__new">R$ 250</span>
+            </div>
+          </div>
+
+          <p style="margin-top: 18px;">A tabela vira uma imagem bonita pra você mandar no WhatsApp quando alguém pedir orçamento. Sem ela, cada conversa é uma negociação que te trava emocionalmente. Com ela, você manda e fica tranquila.</p>
+        </div>
+      </div>
+
+      <!-- Entrega 04 - Junho -->
+      <div class="deliverable reveal">
+        <div class="deliverable__head">
+          <div class="deliverable__num">04</div>
+          <div class="deliverable__deadline">
+            Mês inteiro
+            <strong>Junho · 1 a 30</strong>
+          </div>
+        </div>
+        <h3 class="deliverable__title">Bombar em <em>São João.</em></h3>
+        <div class="deliverable__body">
+          <p>Junho é a sua corrida. É o teste do plano e a prova de que você está no caminho certo. Em Caruaru, não tem mês melhor pra acelerar do que esse — todo mundo tem festa, todo mundo quer se produzir, todo mundo está procurando.</p>
+        </div>
+
+        <div class="goal">
+          <div class="goal__label">Meta de junho</div>
+          <div class="goal__number">15</div>
+          <div class="goal__caption">atendimentos pagos<br>no mês de São João.</div>
+        </div>
+
+        <div class="deliverable__body">
+          <p><strong>Por que 15?</strong> É 3x o seu volume médio atual. É factível com a sazonalidade do mês. E é mensurável sem ambiguidade — no dia 1º de julho a gente sabe se bateu ou não. Sem panos quentes.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Spotlight do sábado ===== -->
+  <section>
+    <div class="section-eyebrow reveal">Atenção especial</div>
+    <h2 class="section-title reveal">A oportunidade <em>que você já tem.</em></h2>
+
+    <div class="spotlight reveal">
+      <div class="spotlight__star">✶</div>
+      <div class="spotlight__label">Sua amiga do estúdio</div>
+      <h3 class="spotlight__title">Esse vínculo é seu maior ativo agora.</h3>
+      <p>Ela tem 8 anos de mercado, fila de noivas até 2027, mora a 20 minutos de você, já te chamou pra assistir, e cogita dar curso. Isso é mentoria de proximidade num mercado onde mentoria boa custa caro e exige viagem pra Recife ou São Paulo.</p>
+      <p>Você não precisa ir pra Recife fazer curso de noiva agora. Você precisa <strong>grudar</strong> nessa parceria por 4 a 6 meses, acumular casamentos como assistente, e construir relação. O resto vem.</p>
+      <p>Sobre a comissão de 30% — esse papo fica pra daqui a 6 semanas, quando a relação estiver mais sedimentada. Por enquanto, o que importa é estar lá, presente, útil, sábado após sábado.</p>
+    </div>
+  </section>
+
+  <!-- ===== Ritmo semanal ===== -->
+  <section>
+    <div class="section-eyebrow reveal">Ritmo</div>
+    <h2 class="section-title reveal">Como vai ser <em>nossa rotina.</em></h2>
+    <p class="section-intro reveal">Disciplina externa enquanto a interna se reorganiza. Sem isso, plano nenhum funciona.</p>
+
+    <ul class="rhythm">
+      <li class="reveal">
+        <span class="rhythm__when">Toda<br>semana</span>
+        <span class="rhythm__what"><strong>Reunião nossa, mesmo dia, mesma hora.</strong> Você me mostra o que fez, eu te ajudo a destravar o que travou. Não-negociável — mesmo se a semana foi ruim, a gente conversa.</span>
+      </li>
+      <li class="reveal">
+        <span class="rhythm__when">Todo<br>sábado</span>
+        <span class="rhythm__what"><strong>Estúdio com sua amiga.</strong> Mesmo que seja só pra observar, mesmo que ela não te pague. Sua escola.</span>
+      </li>
+      <li class="reveal">
+        <span class="rhythm__when">Todo<br>dia</span>
+        <span class="rhythm__what"><strong>Stories no Instagram.</strong> Não precisa ser produção — precisa ser presença. 1 a 3 stories por dia. Bastidor, café, processo, conteúdo da amiga, qualquer coisa.</span>
+      </li>
+      <li class="reveal">
+        <span class="rhythm__when">3x na<br>semana</span>
+        <span class="rhythm__what"><strong>Post no feed.</strong> Segunda, quarta, sexta. Não precisa ser lançamento — precisa ser regularidade.</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===== O que eu faço ===== -->
+  <section>
+    <div class="section-eyebrow reveal">Comigo</div>
+    <h2 class="section-title reveal">O que eu faço <em>do meu lado.</em></h2>
+    <p class="section-intro reveal">Eu vou estar dentro disso. Não é torcida — é trabalho.</p>
+
+    <div class="deliverable reveal" style="background: var(--bg-soft); border-color: var(--line-strong);">
+      <ul class="deliverable__list" style="margin-top: 0;">
+        <li><strong>Identidade visual mínima:</strong> logo, paleta, template de Instagram, modelo de tabela de preços bonita pra mandar no WhatsApp.</li>
+        <li><strong>Google Meu Negócio</strong> configurado e otimizado. Esse é um hack subutilizado em Caruaru — vai te fazer aparecer pra quem busca "maquiadora perto de mim".</li>
+        <li><strong>Tráfego pago em junho</strong> — vou impulsionar o reel-âncora pra atrair atendimentos do São João.</li>
+        <li><strong>Reuniões semanais</strong> de planejamento e ajuste de rota.</li>
+        <li><strong>Revisão dos seus posts</strong> antes de publicar, se você quiser. Pra calibrar copy e estética.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Closing ===== -->
+  <section class="closing">
+    <div class="closing__quote reveal">Eu vou estar do seu lado. Mas o trabalho é seu. Ninguém vai poder fazer por você.</div>
+
+    <div class="reveal">
+      <p>Você falou que precisa de uma puxada de orelha. Considera essa a primeira: <strong>cumpre as quatro entregas</strong>. Não porque eu mandei, mas porque a Thaís de daqui a um ano depende da Thaís de hoje começar.</p>
+
+      <p>Se em algum momento bater desespero, me avisa. Antes de travar três meses como aconteceu antes, fala comigo. A gente ajusta o plano, encolhe a meta, redesenha o que for. O que não pode é silêncio.</p>
+
+      <p>E quando junho terminar, no dia 1º de julho, a gente senta, olha o resultado, e desenha o próximo passo — que provavelmente vai ter mais a ver com noiva, com curso, com posicionamento de longo prazo. Mas agora, só junho.</p>
+
+      <p style="margin-top: 28px;"><strong>Te amo. Vamos.</strong></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="mark">✶</div>
+    <p class="by">Plano preparado com cuidado por <em>Arthur</em><br>Caruaru · maio de 2026</p>
+  </footer>
+
+</main>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const idx = Array.from(entry.target.parentNode.querySelectorAll('.reveal')).indexOf(entry.target);
+        entry.target.style.transitionDelay = `${Math.min(idx * 50, 250)}ms`;
+        entry.target.classList.add('is-in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  window.addEventListener('load', () => {
+    document.querySelectorAll('.hero .reveal').forEach((el, i) => {
+      setTimeout(() => el.classList.add('is-in'), 80 + i * 110);
+    });
+  });
+</script>
+
+</body>
+</html>
